@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektro Tabib</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   
+    <style>
+        body {
+            background: linear-gradient(145deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+       
+        .link-btn {
+            transition: all 0.3s ease;
+        }
+        .link-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px -5px rgba(255, 107, 26, 0.35);
+        }
+       
+        .logo-ring {
+            background: linear-gradient(135deg, #FF6B1A, #cc4d00);
+            padding: 4px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        
+        .logo-inner {
+            background: #0f0f0f;
+            border-radius: 50%;
+            width: 88px;
+            height: 88px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;           /* Muhim! */
+            box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.6);
+        }
+        
+        .logo-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;          /* Rasm to'liq to'ldiradi */
+            border-radius: 50%;         /* Dumaloq qiladi */
+        }
+       
+        .orange-glow:hover {
+            box-shadow: 0 0 25px rgba(255, 107, 26, 0.6);
+        }
+       
+        .divider {
+            border: none;
+            height: 1px;
+            background: #2a2a2a;
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 md:p-6">
+    <div class="max-w-md w-full mx-auto">
+       
+        <!-- Header -->
+        <div class="text-center mb-10">
+            <div class="logo-ring mx-auto mb-4">
+                <div class="logo-inner">
+                    <img src="T (2).jpg" alt="Elektro Tabib Logo">
+                </div>
+            </div>
+            <h1 class="text-4xl font-black text-white tracking-tighter">Elektro Tabib</h1>
+            <p class="mt-2 text-orange-500 font-semibold tracking-widest text-sm">PREMIUM EV & HYBRID SERVICE</p>
+            <p class="text-slate-500 text-sm mt-1">Toshkent • O'zbekiston</p>
+        </div>
+
+        <!-- Links -->
+        <div class="space-y-3">
+            <!-- Telegram Kanal -->
+            <a href="https://t.me/elektrotabib" target="_blank"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-orange-500/10">
+                    <i class="fa-brands fa-telegram text-2xl text-[#FF6B1A]"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">Telegram Kanal</div>
+                    <div class="text-xs text-slate-400">@elektrotabib</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+
+            <!-- Lichkaga yozish -->
+            <a href="https://t.me/elektro_tabib" target="_blank"
+               class="link-btn orange-glow flex items-center gap-4 text-white font-bold py-4 px-5 rounded-3xl border border-orange-500/60 shadow-lg"
+               style="background: linear-gradient(135deg, #FF6B1A 0%, #e55a00 100%);">
+                <div class="w-11 h-11 rounded-2xl bg-white/20 flex items-center justify-center">
+                    <i class="fa-solid fa-paper-plane text-xl"></i>
+                </div>
+                <div class="flex-1">
+                    <div>Lichkaga Murojaat</div>
+                    <div class="text-xs text-orange-100">@elektro_tabib</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-white/80"></i>
+            </a>
+
+            <hr class="divider">
+
+            <!-- YouTube, Instagram, Lokatsiya, Telefon ... (qolgan qismi o'zgarmadi) -->
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/channel/UCABqhHzmtM5jdLXJbu6rQow" target="_blank"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-red-500/10">
+                    <i class="fa-brands fa-youtube text-2xl text-red-500"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">YouTube</div>
+                    <div class="text-xs text-slate-400">Elektro Tabib</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/elektro_tabib" target="_blank"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-pink-500/10">
+                    <i class="fa-brands fa-instagram text-2xl text-pink-500"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">Instagram</div>
+                    <div class="text-xs text-slate-400">@elektro_tabib</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+
+            <!-- Lokatsiya -->
+            <a href="https://yandex.uz/maps/-/CPhwZ8iY" target="_blank"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-green-500/10">
+                    <i class="fa-solid fa-location-dot text-2xl text-green-400"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">Lokatsiya</div>
+                    <div class="text-xs text-slate-400">Yandex Xarita</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+
+            <!-- Telefon -->
+            <a href="tel:+998943334433"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-orange-500/10">
+                    <i class="fa-solid fa-phone text-xl text-[#FF6B1A]"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">Qo'ng'iroq qilish</div>
+                    <div class="text-xs text-slate-400">+998 94 333 44 33</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+        </div>
+
+        <div class="text-center mt-12">
+            <p class="text-slate-600 text-xs">© 2026 Elektro Tabib • Toshkent</p>
+        </div>
+    </div>
+</body>
+</html>
