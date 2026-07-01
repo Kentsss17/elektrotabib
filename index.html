@@ -6,13 +6,11 @@
     <title>Elektro Tabib</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-   
     <style>
         body {
             background: linear-gradient(145deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
             font-family: system-ui, -apple-system, sans-serif;
         }
-       
         .link-btn {
             transition: all 0.3s ease;
         }
@@ -20,14 +18,12 @@
             transform: translateY(-3px);
             box-shadow: 0 10px 20px -5px rgba(255, 107, 26, 0.35);
         }
-       
         .logo-ring {
             background: linear-gradient(135deg, #FF6B1A, #cc4d00);
             padding: 4px;
             border-radius: 50%;
             display: inline-block;
         }
-        
         .logo-inner {
             background: #0f0f0f;
             border-radius: 50%;
@@ -36,21 +32,18 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;           /* Muhim! */
+            overflow: hidden;
             box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.6);
         }
-        
         .logo-inner img {
             width: 100%;
             height: 100%;
-            object-fit: cover;          /* Rasm to'liq to'ldiradi */
-            border-radius: 50%;         /* Dumaloq qiladi */
+            object-fit: cover;
+            border-radius: 50%;
         }
-       
         .orange-glow:hover {
             box-shadow: 0 0 25px rgba(255, 107, 26, 0.6);
         }
-       
         .divider {
             border: none;
             height: 1px;
@@ -61,7 +54,7 @@
 </head>
 <body class="min-h-screen flex items-center justify-center p-4 md:p-6">
     <div class="max-w-md w-full mx-auto">
-       
+
         <!-- Header -->
         <div class="text-center mb-10">
             <div class="logo-ring mx-auto mb-4">
@@ -74,24 +67,38 @@
             <p class="text-slate-500 text-sm mt-1">Toshkent • O'zbekiston</p>
         </div>
 
-                    <!-- Lichkaga yozish -->
-            <a href="https://t.me/elektro_tabib" target="_blank"
-               class="link-btn orange-glow flex items-center gap-4 text-white font-bold py-4 px-5 rounded-3xl border border-orange-500/60 shadow-lg"
-               style="background: linear-gradient(135deg, #FF6B1A 0%, #e55a00 100%);">
-                <div class="w-11 h-11 rounded-2xl bg-white/20 flex items-center justify-center">
-                    <i class="fa-solid fa-paper-plane text-xl"></i>
-                </div>
-                <div class="flex-1">
-                    <div>Lichkaga Murojaat</div>
-                    <div class="text-xs text-orange-100">@elektro_tabib</div>
-                </div>
-                <i class="fa-solid fa-arrow-right text-white/80"></i>
-            </a>
+        <!-- Lichkaga yozish -->
+        <a href="https://t.me/elektro_tabib" target="_blank"
+           class="link-btn orange-glow flex items-center gap-4 text-white font-bold py-4 px-5 rounded-3xl border border-orange-500/60 shadow-lg"
+           style="background: linear-gradient(135deg, #FF6B1A 0%, #e55a00 100%);">
+            <div class="w-11 h-11 rounded-2xl bg-white/20 flex items-center justify-center">
+                <i class="fa-solid fa-paper-plane text-xl"></i>
+            </div>
+            <div class="flex-1">
+                <div>Lichkaga Murojaat</div>
+                <div class="text-xs text-orange-100">@elektro_tabib</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-white/80"></i>
+        </a>
 
-            <hr class="divider">
+        <hr class="divider">
 
         <!-- Links -->
         <div class="space-y-3">
+
+            <!-- Veb-sayt -->
+            <a href="https://elektrotabib.uz" target="_blank"
+               class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
+                <div class="w-11 h-11 rounded-2xl flex items-center justify-center bg-orange-500/10">
+                    <i class="fa-solid fa-globe text-2xl text-[#FF6B1A]"></i>
+                </div>
+                <div class="flex-1">
+                    <div class="font-semibold">Rasmiy Sayt</div>
+                    <div class="text-xs text-slate-400">elektrotabib.uz</div>
+                </div>
+                <i class="fa-solid fa-arrow-right text-slate-500"></i>
+            </a>
+
             <!-- Telegram Kanal -->
             <a href="https://t.me/elektrotabib" target="_blank"
                class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
@@ -105,7 +112,6 @@
                 <i class="fa-solid fa-arrow-right text-slate-500"></i>
             </a>
 
-            <!-- YouTube, Instagram, Lokatsiya, Telefon ... (qolgan qismi o'zgarmadi) -->
             <!-- YouTube -->
             <a href="https://www.youtube.com/channel/UCABqhHzmtM5jdLXJbu6rQow" target="_blank"
                class="link-btn flex items-center gap-4 bg-[#1a1a1a] hover:bg-[#222] border border-[#333] hover:border-orange-500/30 text-white font-medium py-4 px-5 rounded-3xl">
@@ -157,6 +163,7 @@
                 </div>
                 <i class="fa-solid fa-arrow-right text-slate-500"></i>
             </a>
+
         </div>
 
         <div class="text-center mt-12">
